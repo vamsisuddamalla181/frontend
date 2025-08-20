@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family:"Roboto";
+        }
+        .ex{
+            width:500px;
+            height:210px;
+            background-color: rgb(233, 233, 245);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+
+        }
+        .new{
+            color: rgb(241, 166, 26);
+        }
+        .mack{
+            font-weight: 500;
+        }
+        .amount{
+            color: rgb(57, 82, 104);
+        }
+        .but{
+            background-color: rgb(39, 39, 187);
+            color: aliceblue;
+            padding-inline: 8px;
+            padding-block: 3px;
+            border-radius: 12px;
+        }
+        .image{
+            width: 30px;
+            height:30px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: black;
+            object-fit:fill;
+            border-radius: 200px;
+        }
+        .input{
+             padding-top: 7px;
+            padding-bottom: 2px;
+            margin-left: 5px;
+        }
+        .input:hover{
+            box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.18);
+            border: none;
+            border-radius: 3px;
+            
+        }
+        .submit{
+            padding-top: 7px;
+            padding-bottom: 2px;
+            margin-left: 5px;
+            
+    
+        }
+        .divv{
+            display: flex;
+            padding-inline: 10px;
+            width:300px;
+            height: 60px;
+            background-color: rgb(224, 224, 238);
+            align-items: center;
+            margin-top: 20px;
+            gap: 5px;
+            justify-content:space-between;
+            border-radius: 90px;
+        }
+        .ere{
+            display: flex;
+            align-items: center;
+        }
+        .Tweet{
+            justify-content: right;
+            align-items: center;
+            background-color: rgb(85, 94, 228);
+            color: rgb(236, 239, 241);
+            border: none;
+            padding-inline: 5px;
+            padding-block: 3px;
+            border-radius: 12px;
+            transition: opacity 1s;
+        }
+        .divv:hover{
+            cursor: pointer;
+            box-shadow: 6px 6px 5px rgb(0,0,0,0.15);
+        }
+        .Tweet:hover{
+            cursor: pointer;
+            opacity: 0.5;
+            transform: scale(1.1) 
+        }
+        .box1{
+            margin-top: 30px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .box2{
+            display: block;
+        }
+        .su{
+            display: inline-block;
+            margin-top: 30px;
+            background-color: rgb(226, 183, 183);
+            border-radius: 10px;
+        }
+        .sup{
+            display: inline-block;
+            justify-content: center;
+            align-items: center;
+        }
+        .customer{
+            margin-top: 10px;
+            width:300px;
+            display: inline-block;
+        }
+        .supp{
+            display: inline-block;
+            justify-content: center;
+            vertical-align: middle;
+            height:50px;
+        }
+        .google{
+            margin-top: 30px;
+            background-color: rgb(104, 219, 181);
+            width:400px;
+            height:100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .form{
+            background-color: rgb(241, 91, 91);
+            width:400px;
+            height: 200px;
+            margin-top:30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .googlee{
+            width: 100px;
+            height: 50px;
+        }
+        .email{
+           width:300px; 
+           border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="ex">
+        <p class="new">New</p>
+        <p class="mack">Mackbook pro</p>
+        <h1 class="super">Supercharged for pros</h1>
+        <p class="amount">From &#36 1999</p>
+        <buton class="but">Buy</buton>
+        
+
+    </div>
+    <div class="divv">
+        <div class="ere">
+            <img class="image" src="./MainBefore.jpg">
+    <!-- <input class="input" type="text" placeholder="Search Google for URL"><button class="submit">Submit</button> -->
+    <p class="par">What's Happening??</p>
+        </div>
+    <button class="Tweet">Tweet</button>
+    </div>
+    <input class="box1" type="text" placeholder="Name">
+    <input class="box2" type="text" placeholder="Email">
+    <div>
+        <div class="su">
+        <div class="sup">
+        <p class="customer">Thanks for your chatting with our customer support.would you like to take our survey?</p>
+    </div>
+    <div class="supp">
+            <button>Yes</button>
+            <button>No</button>
+    </div>
+    </div>
+    <div class="google">
+            <img class="googlee" src="./google.png">
+            <input type="text" placeholder="Search here to know">
+    </div>
+    <div class="form">
+        <div>
+        <input type="text" placeholder="First Name">
+        <input type="text" placeholder="Last Name">
+    </div>
+    <div>
+        <input class="email" type="text" placeholder="Email">
+    </div>
+    <div>
+        <input class="email" type="password" placeholder="Please enter password">
+    </div>
+    <div>
+        <button class="signup">signup</button>
+    </div>
+    </div>
+</body>
+</html>

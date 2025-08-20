@@ -91,7 +91,6 @@ li a{
     width:33%
 
  }
-
  div:hover{
     cursor: pointer;
     background-color: blueviolet;
@@ -103,13 +102,7 @@ li a{
 .division{
     display: flex;
 }
-button{
-    margin-top: 40px;
-}
 
-button:hover{
-    cursor: pointer;
-}
 .image{
     display: block;
 }
@@ -118,4 +111,86 @@ button:hover{
 }
 .mark{
     display: block;
+}
+.divison-button{
+    background-color: rgb(248, 116, 8);
+    cursor: pointer;
+    color: beige;
+    border: 1px solid black;
+    padding: 5px 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    transform: opacity 1s;
+}
+.divison-button:hover{
+    background-color: rgb(230, 109, 11);
+    opacity: 0.7;
+    
+}
+.divison-button:active{
+    background-color:rgb(14, 231, 32) ;
+}
+.next-button{
+    background-color: rgb(233, 223, 215);
+    cursor: pointer;
+    color: beige;
+    border: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+.next-button:hover{
+    background-color: rgb(230, 109, 11);
+    opacity: 0.7;
+}
+.next-button:active{
+    background-color: rgb(14, 231, 32);
+}
+.anc{
+    color: rgb(16, 223, 51);
+    text-decoration: none;
+}
+.anc:hover{
+    color: black;
+}
+.Youtube-button{
+    background-color: crimson;
+    border:1px solid black;
+    margin-left: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+    transition: opacity 0.15s;
+}
+.Youtube-button:hover{
+    background-color:rgb(241, 132, 7) ;
+    opacity: 0.7;
+}
+.Youtube-button:active{
+    background-color:rgb(16, 223, 51) ;
+    color: white;
+}
+.att-button{
+    background-color: rgb(160, 115, 233);
+    cursor: pointer;
+    color: beige;
+    border: 1px solid black;
+    padding: 5px 5px;
+    border-radius: 5px;
+    font-style: italic;
+    margin-left: 10px;
+    
+}
+.att-button:hover{
+    background-color: rgb(243, 158, 31);
+    opacity: 0.7;
+    box-shadow: 5px 5px 10px rgb(0,0,0,0.55);
+}
+.att-button:active{
+    background-color: rgb(16, 223, 51);
 }
